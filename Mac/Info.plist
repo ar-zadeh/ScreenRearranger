@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key>
+    <string>ScreenRearrangeMac</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.screenrearrange.mac</string>
+    <key>CFBundleName</key>
+    <string>Screen Rearrange</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <!-- Hide from the Dock — menu bar only app -->
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <!-- Required for local network server (NWListener) -->
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>Screen Rearrange needs local network access to receive commands from the iPhone app.</string>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_screenrearrange._tcp</string>
+    </array>
+</dict>
+</plist>
